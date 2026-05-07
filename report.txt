@@ -1,0 +1,17 @@
+DATA CLEANING REPORT
+=====================
+
+Final Shape: (6, 5)
+
+              id  name department        salary        age
+count   6.000000     6          6      6.000000   6.000000
+unique       NaN     5          4           NaN        NaN
+top          NaN  Arun         IT           NaN        NaN
+freq         NaN     2          3           NaN        NaN
+mean    3.500000   NaN        NaN  48800.000000  27.000000
+std     1.870829   NaN        NaN   2481.934729   1.897367
+min     1.000000   NaN        NaN  45000.000000  25.000000
+25%     2.250000   NaN        NaN  47450.000000  25.500000
+50%     3.500000   NaN        NaN  49400.000000  27.000000
+75%     4.750000   NaN        NaN  50000.000000  27.750000
+max     6.000000   NaN        NaN  52000.000000  30.000000
